@@ -9,3 +9,4 @@ outline: false
 - [AI 使用指南](./ai-guide.md)
 - [购买chatGPT plus的历程](./chatGPT-plus-guide.md)
 - [通过chatGPT IOS订阅plus](./subscribe-by-ios.md)
+- [与 Lauren Tan 一起打造软件工厂](./software-factories-with-Lauren-Tan.md)
